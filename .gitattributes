@@ -1,0 +1,5 @@
+# Finales de línea LF en todo el repo (Prettier y CI en Linux los esperan)
+* text=auto eol=lf
+*.png binary
+*.ico binary
+*.xlsx binary

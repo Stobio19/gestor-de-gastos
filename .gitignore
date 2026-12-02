@@ -1,0 +1,28 @@
+# dependencias
+node_modules/
+
+# Next.js / build
+.next/
+out/
+build/
+*.tsbuildinfo
+next-env.d.ts
+
+# entorno (secretos) — nunca subir
+.env
+.env*.local
+!.env.example
+
+# pruebas
+coverage/
+playwright-report/
+test-results/
+
+# varios
+.DS_Store
+*.log
+.vercel
+*.pem
+
+# cliente generado por Prisma
+/src/generated/
